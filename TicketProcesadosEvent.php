@@ -49,7 +49,6 @@
          */
         public function broadcastOn()
         {
-            //return new Channel('BSA_PROD_MOVE_cantidad-ticket-procesados');
             return new Channel('BSA_PROD_MOVE_panel-1-dashboard');
         }
     }

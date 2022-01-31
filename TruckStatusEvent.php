@@ -35,15 +35,9 @@
             $data       = [];
             foreach($trucks as $truck)
             {
-                $t             = new \stdClass();
-                $t->truck_code = $truck->truck_code;
-                //$t->plant_code        = $truck->plant_code;
-                //$t->state             = $truck->state;
-                //$t->plant             = new \stdClass();
-                //$t->plant->name       = (isset($truck->plant->name) ? $truck->plant->name : '');
-                $t->created_at = $truck->created_at;
-                //$t->num_guia = $truck->num_guia;
-                //$t->tamano_carga = $truck->tamano_carga;
+                $t                    = new \stdClass();
+                $t->truck_code        = $truck->truck_code;
+                $t->created_at        = $truck->created_at;
                 $data[$t->truck_code] = $t;
             }
             $this->message = $data;
@@ -56,7 +50,6 @@
          */
         public function broadcastOn()
         {
-            //return new PrivateChannel('BSA_PROD_MOVE_channel-name');
             return new Channel('BSA_PROD_MOVE_truck-status');
         }
     }
