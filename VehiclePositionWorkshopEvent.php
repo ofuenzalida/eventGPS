@@ -3,7 +3,7 @@
     namespace App\Events;
 
     use App\Libraries\GpsVehicleLibrary;
-    use App\Models\GpsJob\Ticket\TicketModel;
+    use App\Models\Bsa\Pgsql\GpsBsa\TicketModel;
     use Illuminate\Broadcasting\Channel;
     use Illuminate\Broadcasting\InteractsWithSockets;
     use Illuminate\Contracts\Broadcasting\ShouldBroadcast;
