@@ -5,7 +5,7 @@
     use App\Models\PlantModel;
     use App\Models\PlantXGeofenceModel;
     use App\Models\TruckXGpsModel;
-    use App\Models\Web\DeviceModel;
+    use App\Models\Bsa\MariaDb\Tracking\DeviceModel;
     use Illuminate\Broadcasting\Channel;
     use Illuminate\Broadcasting\InteractsWithSockets;
     use Illuminate\Contracts\Broadcasting\ShouldBroadcast;
